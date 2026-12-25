@@ -1,0 +1,260 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings: 0
+  smallestOccluder: 5
+  smallestHole: 0.25
+  backfaceThreshold: 100
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.138, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.42, b: 0.42, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000f000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 12
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 0
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    Resolution: 2
+    BakeResolution: 40
+    AtlasSize: 1024
+    MeshResolutionStandard: 1
+    Mapping: 0.5
+    SampleCount: 8
+    Filtering: 1
+    FilteringRadius: 0.5
+    AntiAliasingSamples: 1
+    DirectionalMode: 1
+    ShadowRadius: 0.5
+    ShadowAngle: 0.05
+    ReiterateForFromNonDir: 0
+    PlatformName: ""
+    OutputFormat: 0
+    TextureCompression: 1
+    ShowResolution: 0
+    ShowRealtime: 0
+    ShowBaked: 0
+    ComputeAverageHDR: 0
+    SystemTag: ""
+    OutputSize: {x: 1024, y: 1024}
+  m_LightmapData: []
+  m_LightmapSettings:
+    m_BakedColorSpace: 1
+    m_FaceOrientation: 0
+    m_Padding: 2
+    m_IsDecomposeShadowmapsTofar: 0
+  m_RenderingSettings:
+    m_BounceScale: 1
+  m_ProbeSettings:
+    m_BakeProbeChannels: 0
+  m_LightmapUnwrapSettings:
+    m_ScaleInLightmap: 1
+    m_Padding: 4
+  m_LightmapStreamingSettings:
+    m_LightmapStreamingEnabled: 0
+  m_LightmapStreamingData:
+    m_LightmapData: []
+  m_LightmapGroup: []
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  agentTypeID: 0
+  agentRadius: 0.5
+  agentHeight: 2
+  agentSlope: 45
+  agentClimb: 0.4
+  ledgeDropHeight: 0
+  maxJumpAcrossDistance: 0
+  minRegionArea: 2
+  manualCellSize: 0
+  cellSize: 0.16666667
+  manualTileSize: 0
+  tileSize: 256
+  accuratePlacement: 0
+  debug:
+    m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &5
+GameObject:
+  m_ObjectHideFlags: 0
+  m_Enabled: 1
+  m_Name: Main Camera
+  m_Component:
+  - component: {fileID: 6}
+  - component: {fileID: 7}
+  - component: {fileID: 8}
+  m_Layer: 0
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!20 &6
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_ClearFlags: 1
+  m_BackGroundColor: {r: 0.192, g: 0.302, b: 0.475, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxis: 1
+  m_FieldOfView: 60
+  m_OrthoSize: 5
+  m_NearClip: 0.3
+  m_FarClip: 1000
+  m_Orthographic: 0
+  m_Depth: 0
+  m_CullingMask: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_CommandBufferCount: 0
+  m_TargetDisplayMask: 1
+  m_StereoSeparation: 0.022
+  m_StereoConvergence: 1
+  m_StereoMirrorMode: 0
+  m_UsePhysicalProperties: 0
+  m_FocalLength: 50
+  m_SensorSize: 36
+  m_LensShift: {x: 0, y: 0}
+  m_GateFit: 0
+  m_DefaultIsAsymmetrical: 0
+  m_SoftLayerMask: 0
+  m_RecalculateFrustum: 0
+  m_UsePhysicalCulling: 0
+  m_CullingMatrix: {0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0}
+--- !u!81 &7
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Enabled: 1
+--- !u!114 &8
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 00000000000000000000000000000000, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_OnStartBuild: {fileID: 0}
+--- !u!1 &9
+GameObject:
+  m_ObjectHideFlags: 0
+  m_Enabled: 1
+  m_Name: Directional Light
+  m_Component:
+  - component: {fileID: 10}
+  - component: {fileID: 11}
+  m_Layer: 0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &10
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 10
+  m_Type: 1
+  m_Shape: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Brightness: 1.1
+  m_Intensity: 1.1
+  m_Range: 20
+  m_SpotAngle: 35
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize: 10
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.5
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrix: {0: 1, 1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0, 10: 1, 11: 0, 12: 0, 13: 0, 14: 0, 15: 1}
+  m_Collision: 0
+  m_DisplayAreaLightShadow: 0
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightmappingOnRequest: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_UseShadowRadius: 0
+  m_UseShadowAngle: 0
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseColorTemperatureOnRequest: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_LightCookie: {fileID: 0}
+  m_LightMappingOnRequest: 0
+--- !u!114 &11
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 00000000000000000000000000000000, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

@@ -22,12 +22,13 @@ namespace TacticalDrill.AI
         private void Awake()
         {
             agent = GetComponent<NavMeshAgent>();
-            health = config.aiHealth;
+            health = config != null ? config.aiHealth : 80f;
+            agent.enabled = NavMesh.IsLoaded;
         }
 
         private void Update()
         {
-            if (!alive) return;
+            if (!alive || !agent.enabled) return;
             attackCooldown -= Time.deltaTime;
 
             if (player == null)

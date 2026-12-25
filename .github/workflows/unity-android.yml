@@ -35,14 +35,17 @@ jobs:
         with:
           unityVersion: 6000.0.25f1
           targetPlatform: Android
-          buildMethodName: TacticalDrill.Editor.PrototypeBuilder.BuildApk
           projectPath: .
-          outputPath: Build/Android
+          buildsPath: Build/Android
+          buildName: TacticalDrill
+          buildMethod: TacticalDrill.Editor.PrototypeBuilder.BuildApk
+          androidExportType: androidPackage
           allowDirtyBuild: true
+          customParameters: -batchmode -nographics -quit
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: tactical-drill-apk
-          path: Build/Android/*.apk
+          path: Build/Android/**/*.apk
           retention-days: 14
