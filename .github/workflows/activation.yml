@@ -1,19 +1,31 @@
-name: Acquire Unity Activation File
+name: Unity License Diagnostics
 
 on:
   workflow_dispatch:
 
 jobs:
-  activation:
-    name: Request manual activation file
+  diagnose:
+    name: Check Unity Secrets Availability
     runs-on: ubuntu-latest
     steps:
-      - name: Request manual activation file
-        id: getManualLicenseFile
-        uses: game-ci/unity-request-activation-file@v2
-
-      - name: Expose activation file
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ steps.getManualLicenseFile.outputs.filePath }}
-          path: ${{ steps.getManualLicenseFile.outputs.filePath }}
+      - name: Check required Unity secrets
+        env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        shell: bash
+        run: |
+          missing=0
+          for name in UNITY_EMAIL UNITY_PASSWORD UNITY_SERIAL UNITY_LICENSE; do
+            if [ -z "${!name}" ]; then
+              echo "::warning::${name} is empty"
+              missing=1
+            else
+              echo "${name} is configured"
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "::error::Unity license secrets are not complete. Configure UNITY_LICENSE or UNITY_SERIAL plus Unity account secrets."
+            exit 1
+          fi
